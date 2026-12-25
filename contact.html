@@ -1,0 +1,856 @@
+<!DOCTYPE html><html lang="fa" class="fa"><head>
+<!-- STOCKHOLM-LIKE LOADER — boot + styles (font-safe) -->
+<script>
+  document.documentElement.classList.add('boot'); /* فقط زمان لودینگ */
+</script>
+<style>
+  html.boot{ overflow:hidden; }
+
+  /* اوورلی سفید تمام‌صفحه */
+  #logoSplash{
+    position:fixed; inset:0; background:#fff; z-index:2147483650;
+    display:grid; place-items:center; transition:opacity .45s ease;
+  }
+  #logoSplash.hide{ opacity:0; pointer-events:none; }
+
+  .ls-wrap{ position:relative; display:flex; align-items:center; justify-content:center; }
+
+  /* لوگوی متنی: وزن/فونت از بدنه به ارث؛ بدون بولدِ مصنوعی */
+  .ls-logo{
+    position:relative; line-height:1.15;
+    font-size:clamp(24px, 2.30vw, 44px);
+    font-family:inherit;
+    font-weight:inherit;
+    letter-spacing:.2px;
+    -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility;
+    text-transform:none !important;
+    font-synthesis: none; /* ← جلوی بولد/ایتالیک مصنوعی را می‌گیرد */
+    opacity:0;            /* ابتدا پنهان تا فونت آماده شود */
+  }
+  /* وقتی آماده شدیم، نمایش بده */
+  #logoSplash.play .ls-logo{ opacity:1; }
+
+  .ls-logo .base{
+    color:#e5e5e5; opacity:1;
+    animation:lsBaseFade 1200ms ease forwards 200ms;
+    animation-play-state: paused; /* ابتدا Pause */
+  }
+  @keyframes lsBaseFade{ to{ opacity:0; } }
+
+  .ls-logo .reveal{
+    position:absolute; inset:0; color:transparent;
+    background-image:linear-gradient(90deg,#000 0 0);
+    background-size:0% 100%; background-repeat:no-repeat;
+    -webkit-background-clip:text; background-clip:text;
+    animation:lsFill 1200ms ease forwards 200ms;
+    animation-play-state: paused; /* ابتدا Pause */
+  }
+  @keyframes lsFill{ to{ background-size:100% 100%; } }
+
+  /* وقتی آماده شدیم، انیمیشن‌ها را Run کن */
+  #logoSplash.play .ls-logo .base,
+  #logoSplash.play .ls-logo .reveal{ animation-play-state: running; }
+
+  /* هنگام لودینگ، هر Hint پنهان باشد */
+  html.boot .hx-cue, html.boot .hx-cap{ display:none !important; }
+
+  @media (prefers-reduced-motion:reduce){
+    .ls-logo .reveal{ animation:none; background-size:100% 100%; }
+    .ls-logo .base{ animation:none; opacity:0; }
+  }
+</style>
+
+	<meta charset="UTF-8">
+		
+				<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+					
+						
+						<link rel="shortcut icon" type="image/x-icon" href="images/Favicon.png">
+			<link rel="apple-touch-icon" href="images/Favicon.png">
+			
+	<title>Contact | Shimak Studio</title>
+	<link rel="stylesheet" id="wp-block-library-css" href="css/style.min_1.css" type="text/css" media="all">
+<link rel="stylesheet" id="contact-form-7-css" href="css/styles.css" type="text/css" media="all">
+<link rel="stylesheet" id="rabbit_css-css" href="css/rbt-modules.css" type="text/css" media="all">
+<link rel="stylesheet" id="swiper-css" href="css/swiper.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="qi-addons-for-elementor-style-css" href="css/main.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="qi-addons-for-elementor-theme-style-css" href="css/main-theme.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="mediaelement-css" href="css/mediaelementplayer-legacy.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="wp-mediaelement-css" href="css/wp-mediaelement.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="stockholm-default-style-css" href="css/style.css" type="text/css" media="all">
+<link rel="stylesheet" id="stockholm-font-awesome-css" href="css/font-awesome.min.css" type="text/css" media="all">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0" />
+<link rel="stylesheet" id="elegant-icons-css" href="css/style.min_2.css" type="text/css" media="all">
+<link rel="stylesheet" id="linear-icons-css" href="css/style.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="linea-icons-css" href="css/style.min_4.css" type="text/css" media="all">
+<link rel="stylesheet" id="ion-icons-css" href="css/style.min_3.css" type="text/css" media="all">
+<link rel="stylesheet" id="stockholm-stylesheet-css" href="css/stylesheet.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="stockholm-webkit-css" href="css/webkit_stylesheet.css" type="text/css" media="all">
+<link rel="stylesheet" id="stockholm-style-dynamic-css" href="css/style_dynamic.css" type="text/css" media="all">
+<link rel="stylesheet" id="stockholm-responsive-css" href="css/responsive.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="stockholm-style-dynamic-responsive-css" href="css/style_dynamic_responsive.css" type="text/css" media="all">
+<style id="stockholm-style-dynamic-responsive-inline-css" type="text/css">
+.portfolio_detail .info, .portfolio_single_text_holder {
+    margin: 10px 0 28px;
+}
+
+.two_columns_50_50>.column1>.column_inner {
+    padding: 0 5px 0 0;
+}
+
+.two_columns_50_50>.column2>.column_inner {
+    padding: 0 0 0 5px;
+}
+
+.qode-horizontaly-scrolling-portfolio-holder .qode-hspl-custom .qode-hspl-item-inner .qode-hspl-item-holder-inner {
+  
+    padding: 0 13% 0 11%;
+}
+
+.vertical_logo_wrapper {
+   
+    padding-top: 30px;
+}
+
+.qode-horizontaly-scrolling-portfolio-holder .qode-hspl-custom .qode-hspl-item-inner .qode-hspl-item-holder-inner .qode-hspli-item-subtitle-text {
+    margin: 0px 0 30px;
+}
+
+
+.vertical_menu_hidden .vertical_menu {
+
+    width: 203px;
+padding-left: 30px;
+ 
+}
+
+#back_to_top span span, #back_to_top span i{
+transition: all 0.3s ease;
+}
+
+#back_to_top:hover span span, #back_to_top:hover span i{
+transform: translateY(-4px);
+} 
+
+
+.portfolio_navigation a{
+color: #000;
+}
+
+.portfolio_navigation a {
+    font-size: 22px; 
+}
+
+div.wpcf7 .qode-cf-submit-holder .ajax-loader{
+display: none;
+}
+
+.qode-cf-submit-holder{
+display: inline-block;
+position :relative;
+}
+
+.qode-cf-submit-holder:before{
+content: '';
+position: absolute;
+left: 45px;
+right: 46px;
+height: 1px;
+bottom: 15px;
+background-color: #fff;
+z-index: 10;
+pointer-events: none;
+transform: scaleX(0);
+transition: all .3s cubic-bezier(.27,.62,.43,1.01);
+}
+
+.qode-cf-submit-holder:hover:before{
+transform: scaleX(1);
+}
+
+.vertical_menu_hidden .vertical_menu{
+box-shadow: 13px 3px 9px -5px rgba(0, 0, 0, 0.06);
+}
+
+@media only screen and (max-width: 800px){
+.two_columns_66_33 .column1{
+    width: 100%;
+}
+}
+
+@media only screen and (max-width: 800px){
+.two_columns_66_33 .column2{
+    width: 100%;
+}
+}
+
+@media only screen and (max-width: 800px){
+.two_columns_66_33>.column2>.column_inner {
+    padding: 5% 0 0 0;
+}
+}
+
+@media only screen and (max-width: 1000px){
+.q_logo{
+transform: rotate(90deg) translateX(9px);
+}
+}
+
+@media only screen and (min-width: 1001px) and (max-width: 1024px){
+    .qode-horizontaly-scrolling-portfolio-holder-outer .qode-hspl-custom, .qode-horizontaly-scrolling-portfolio-holder-outer .qode-hspl-inner, .qode-horizontaly-scrolling-portfolio-holder-outer article .qode-hspli-image-holder{
+        height: 100vh;
+    }
+}
+
+@media only screen and (max-width: 1000px){
+    .qode-horizontaly-scrolling-portfolio-holder-outer .qode-hspl-custom, .qode-horizontaly-scrolling-portfolio-holder-outer .qode-hspl-inner, .qode-horizontaly-scrolling-portfolio-holder-outer article .qode-hspli-image-holder{
+        height: calc(100vh - 100px);
+    }
+}
+
+@media only screen and (max-width: 600px){
+    .qode-horizontaly-scrolling-portfolio-holder-outer .qode-hspl-inner{
+        height: auto;
+    }
+}
+
+@media only screen and (max-width: 1000px){
+    .content .content_inner>.container>.container_inner, .content .content_inner>.full_width>.full_width_inner, .content .content_inner>.container>.container_inner.default_template_holder{
+        padding-top: 0 !important;
+    }
+}
+</style>
+<style>
+  /* IRANSans فقط برای محدوده‌ی فارسی/عربی — داخل خانواده‌های موجود تزریق می‌شود تا فقط کاراکترهای فارسی با IRANSans بیاید */
+  /* بازه‌ی یونیکد: عربی + اعداد عربی/فارسی + اشکال نمایشی */
+  /* ---- Inter ---- */
+  @font-face{
+    font-family:'Inter';
+    src:url('fonts/IRANSansWeb_UltraLight.woff') format('woff');
+    font-weight:200; font-style:normal; font-display:swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+0660-0669, U+06F0-06F9;
+  }
+  @font-face{
+    font-family:'Inter';
+    src:url('fonts/IRANSansWeb_Light.woff') format('woff');
+    font-weight:300; font-style:normal; font-display:swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+0660-0669, U+06F0-06F9;
+  }
+  @font-face{
+    font-family:'Inter';
+    src:url('fonts/IRANSansWeb.woff') format('woff');
+    font-weight:400; font-style:normal; font-display:swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+0660-0669, U+06F0-06F9;
+  }
+  @font-face{
+    font-family:'Inter';
+    src:url('fonts/IRANSansWeb_Medium.woff') format('woff');
+    font-weight:500; font-style:normal; font-display:swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+0660-0669, U+06F0-06F9;
+  }
+  @font-face{
+    font-family:'Inter';
+    src:url('fonts/IRANSansWeb_Medium.woff') format('woff'); /* نگاشت 600 به Medium */
+    font-weight:600; font-style:normal; font-display:swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+0660-0669, U+06F0-06F9;
+  }
+  @font-face{
+    font-family:'Inter';
+    src:url('fonts/IRANSansWeb_Bold.woff') format('woff');
+    font-weight:700; font-style:normal; font-display:swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+0660-0669, U+06F0-06F9;
+  }
+  @font-face{
+    font-family:'Inter';
+    src:url('fonts/IRANSansWeb_Bold.woff') format('woff'); /* فالس‌بک برای 800/900 */
+    font-weight:800; font-style:normal; font-display:swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+0660-0669, U+06F0-06F9;
+  }
+  @font-face{
+    font-family:'Inter';
+    src:url('fonts/IRANSansWeb_Bold.woff') format('woff');
+    font-weight:900; font-style:normal; font-display:swap;
+    unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+0660-0669, U+06F0-06F9;
+  }
+
+  /* اگر بخش‌هایی با Raleway یا Crete Round ست شده باشند، برای آن‌ها هم تزریق می‌کنیم */
+  @font-face{ font-family:'Raleway'; src:url('fonts/IRANSansWeb.woff') format('woff'); font-weight:400; font-style:normal; font-display:swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+0660-0669, U+06F0-06F9; }
+  @font-face{ font-family:'Raleway'; src:url('fonts/IRANSansWeb_Bold.woff') format('woff'); font-weight:700; font-style:normal; font-display:swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+0660-0669, U+06F0-06F9; }
+  @font-face{ font-family:'Crete Round'; src:url('fonts/IRANSansWeb.woff') format('woff'); font-weight:400; font-style:normal; font-display:swap; unicode-range: U+0600-06FF, U+0750-077F, U+08A0-08FF, U+FB50-FDFF, U+FE70-FEFF, U+0660-0669, U+06F0-06F9; }
+</style>
+
+<link rel="stylesheet" id="stockholm-vertical-responsive-css" href="css/vertical_responsive.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="qi-addons-for-elementor-elementor-css" href="css/elementor.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="elementor-icons-css" href="css/elementor-icons.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="elementor-animations-css" href="css/animations.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="elementor-frontend-css" href="css/frontend.min.css" type="text/css" media="all">
+<link rel="stylesheet" id="elementor-post-71-css" href="css/post-71.css" type="text/css" media="all">
+<script type="text/javascript" src="js/jquery.js"></script>
+<script type="text/javascript" src="js/jquery-migrate.min.js"></script>
+<script type="text/javascript" src="js/gtm4wp-form-move-tracker.js"></script>
+<script type="text/javascript" src="js/hammer.min.js"></script>
+<script type="text/javascript" src="js/virtual-scroll.min.js"></script>
+<link rel="https://api.w.org/" href="https://stockholm40.qodeinteractive.com/wp-json/">
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://stockholm40.qodeinteractive.com/xmlrpc.php?rsd">
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://stockholm40.qodeinteractive.com/wp-includes/wlwmanifest.xml"> 
+<meta name="generator" content="WordPress 5.4.18">
+<link rel="canonical" href="https://stockholm40.qodeinteractive.com/contact/">
+<link rel="shortlink" href="https://stockholm40.qodeinteractive.com/?p=71">
+<style type="text/css">.recentcomments a{display:inline !important;padding:0 !important;margin:0 !important;}</style></head>
+<body class="page-template page-template-full_width page-template-full_width-php page page-id-71 stockholm-core-1.2.2 qi-addons-for-elementor-1.0 select-theme-ver-5.3 vertical_menu_enabled  vertical_menu_hidden menu-animation-underline side_area_uncovered  qode_grid_1300 qode_menu_ elementor-default elementor-kit-9 elementor-page elementor-page-71">
+<!-- SPLASH -->
+<div id="logoSplash" role="status" aria-live="polite">
+  <div class="ls-wrap">
+    <!-- متن لوگو را اینجا بگذار؛ با همان حروف دلخواه (Case) در هر دو span یکسان باشد -->
+    <h1 class="ls-logo" aria-label="Shimak.">
+      <span class="base">Shimak.</span>
+      <span class="reveal">Shimak.</span>
+    </h1>
+  </div>
+</div>
+
+		<div class="wrapper">
+		<div class="wrapper_inner">
+						<a id="back_to_top" href="#">
+				<span class="fa-stack">
+					<i class="fa fa-angle-up"></i>				</span>
+			</a>
+		<aside class="vertical_menu_area with_scroll  ">
+            <a href="#" class="vertical_menu_hidden_button">
+            <span class="vertical_menu_hidden_button_line"></span>
+        </a>
+    	<div class="vertical_area_background"></div>
+	<div class="vertical_logo_wrapper">
+		<div class="q_logo_vertical">
+			<a href="https://stockholm40.qodeinteractive.com/">
+				<img class="normal" src="images/logo-dark.png" alt="Logo">
+<img class="light" src="images/logolihght.png" alt="Logo">
+<img class="dark" src="images/logo-dark.png" alt="Logo">			</a>
+		</div>
+	</div>
+	
+	<nav class="vertical_menu dropdown_animation vertical_menu_toggle vm_hover_event">
+		<ul id="menu-main-menu" class=""><li id="nav-menu-item-42" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home  narrow"><a href="https://stockholm40.qodeinteractive.com/" class=""><i class="menu_icon fa blank"></i><span class="menu-text">Home</span><span class="plus"></span></a></li>
+<li id="nav-menu-item-12" class="menu-item menu-item-type-post_type menu-item-object-page  narrow"><a href="https://stockholm40.qodeinteractive.com/about/" class=""><i class="menu_icon fa blank"></i><span class="menu-text">About</span><span class="plus"></span></a></li>
+<li id="nav-menu-item-73" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-71 current_page_item active narrow"><a href="https://stockholm40.qodeinteractive.com/contact/" class=" current "><i class="menu_icon fa blank"></i><span class="menu-text">Contact</span><span class="plus"></span></a></li>
+</ul>	</nav>
+			<div class="vertical_menu_area_widget_holder">
+			<div id="text-2" class="widget widget_text">			<div class="textwidget"><p><span class="q_font_awsome_icon q_icon_shortcode normal q_font_awsome_icon_holder fa-lg  " style="font-size: 16px;px;color: #c4c4c4;margin: 0 0 18px 0; " data-hover-color="#000000"><a href="https://twitter.com/QodeInteractive" target="_blank" rel="noopener noreferrer"><i class="fa fa-twitter"></i></a></span><br>
+<span class="q_font_awsome_icon q_icon_shortcode normal q_font_awsome_icon_holder fa-lg  " style="font-size: 16px;px;color: #c4c4c4;margin: 0 0 18px 0; " data-hover-color="#000000"><i class="fa fa-pinterest"></i></span><br>
+<span class="q_font_awsome_icon q_icon_shortcode normal q_font_awsome_icon_holder fa-lg  " style="font-size: 16px;px;color: #c4c4c4; " data-hover-color="#000000"><i class="fa fa-instagram"></i></span></p>
+</div>
+		</div>
+            <div id="qodef_separator-2" class="widget qodef-separator-widget" style="margin-bottom:25px"></div>
+        		</div>
+	</aside>	<header class="page_header scrolled_not_transparent  fixed">
+				<div class="header_inner clearfix">
+			<div class="header_bottom clearfix">
+								<div class="container">
+					<div class="container_inner clearfix">
+												<div class="header_inner_left">
+								<div class="mobile_menu_button"><span><i class="fa fa-bars"></i></span></div>
+							<div class="logo_wrapper">
+								<div class="q_logo">
+									<a href="https://stockholm40.qodeinteractive.com/">
+	<img class="normal" src="images/logo-dark.png" alt="Logo">
+<img class="light" src="images/logolihght.png" alt="Logo">
+<img class="dark" src="images/logo-dark.png" alt="Logo">	
+	<img class="sticky" src="images/logo-dark.png" alt="Logo">
+	
+	</a>								</div>
+							</div>
+						</div>
+											</div>
+				</div>
+							<nav class="mobile_menu">
+			<ul id="menu-main-menu-1" class=""><li id="mobile-menu-item-42" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home "><a href="https://stockholm40.qodeinteractive.com/" class=""><span>Home</span></a><span class="mobile_arrow"><i class="fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span></li>
+<li id="mobile-menu-item-12" class="menu-item menu-item-type-post_type menu-item-object-page "><a href="https://stockholm40.qodeinteractive.com/about/" class=""><span>About</span></a><span class="mobile_arrow"><i class="fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span></li>
+<li id="mobile-menu-item-73" class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-71 current_page_item active"><a href="https://stockholm40.qodeinteractive.com/contact/" class=" current "><span>Contact</span></a><span class="mobile_arrow"><i class="fa fa-angle-right"></i><i class="fa fa-angle-down"></i></span></li>
+</ul></nav>			</div>
+		</div>
+	</header>
+			
+			<div class="content content_top_margin">
+								
+				<div class="content_inner">
+										
+										<div class="full_width">
+	<div class="full_width_inner">
+												<div data-elementor-type="wp-page" data-elementor-id="71" class="elementor elementor-71" data-elementor-settings="[]">
+			<div class="elementor-inner">
+				<div class="elementor-section-wrap">
+							<section class="elementor-element elementor-element-62b281b elementor-section-full_width elementor-section-height-default elementor-section-height-default parallax_section_no qode_elementor_container_no qode-content-aligment-left elementor-section elementor-top-section" data-id="62b281b" data-element_type="section">
+						<div class="elementor-container elementor-column-gap-default">
+				<div class="elementor-row">
+				<div class="elementor-element elementor-element-2c92c84 elementor-column elementor-col-50 elementor-top-column" data-id="2c92c84" data-element_type="column">
+			<div class="elementor-column-wrap  elementor-element-populated">
+					<div class="elementor-widget-wrap">
+				<div class="elementor-element elementor-element-95fa1fa elementor-widget elementor-widget-text-editor" data-id="95fa1fa" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-text-editor elementor-clearfix"><h5>Contact</h5></div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-82bf222 elementor-widget elementor-widget-text-editor" data-id="82bf222" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-text-editor elementor-clearfix"><h3>Need help with project<br>Get in touch with me</h3></div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-e51d294 elementor-widget elementor-widget-text-editor" data-id="e51d294" data-element_type="widget" data-widget_type="text-editor.default">
+				<div class="elementor-widget-container">
+					<div class="elementor-text-editor elementor-clearfix"><p>It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a</p></div>
+				</div>
+				</div>
+				<div class="elementor-element elementor-element-3b45777 elementor-widget elementor-widget-stockholm_cf_7" data-id="3b45777" data-element_type="widget" data-widget_type="stockholm_cf_7.default">
+				<div class="elementor-widget-container">
+			    <div class="qode-contact-form-7 qode-contact-form-7-0">
+    <div role="form" class="wpcf7" id="wpcf7-f68-p71-o1" lang="en-US" dir="ltr">
+<div class="screen-reader-response" aria-live="polite"></div>
+<form action="/contact/#wpcf7-f68-p71-o1" method="post" class="wpcf7-form cf7_custom_style_1 demo" novalidate="novalidate">
+<div style="display: none;">
+<input type="hidden" name="_wpcf7" value="68">
+<input type="hidden" name="_wpcf7_version" value="5.1.9">
+<input type="hidden" name="_wpcf7_locale" value="en_US">
+<input type="hidden" name="_wpcf7_unit_tag" value="wpcf7-f68-p71-o1">
+<input type="hidden" name="_wpcf7_container_post" value="71">
+</div>
+<div class="two_columns_50_50 clearfix">
+
+<div class="column1">
+<div class="column_inner">
+<span class="wpcf7-form-control-wrap first-name"><input type="text" name="first-name" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Name"></span>
+</div>
+</div>
+
+<div class="column2">
+<div class="column_inner">
+<span class="wpcf7-form-control-wrap your-name"><input type="text" name="your-name" value="" size="40" class="wpcf7-form-control wpcf7-text wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Email"></span>
+</div>
+</div>
+
+</div>
+
+<div><span class="wpcf7-form-control-wrap your-message"><textarea name="your-message" cols="40" rows="10" class="wpcf7-form-control wpcf7-textarea wpcf7-validates-as-required" aria-required="true" aria-invalid="false" placeholder="Message"></textarea></span></div>
+
+<div class="qode-cf-submit-holder"><input type="submit" value="Submit" class="wpcf7-form-control wpcf7-submit"></div><div class="wpcf7-response-output wpcf7-display-none" aria-hidden="true"></div></form></div>    </div>
+		</div>
+				</div>
+						</div>
+			</div>
+		</div>
+				<div class="elementor-element elementor-element-e841cef elementor-column elementor-col-50 elementor-top-column" data-id="e841cef" data-element_type="column">
+			<div class="elementor-column-wrap  elementor-element-populated">
+					<div class="elementor-widget-wrap">
+				<div class="elementor-element elementor-element-701d301 elementor-widget elementor-widget-qode_google_map" data-id="701d301" data-element_type="widget" data-widget_type="qode_google_map.default">
+				<div class="elementor-widget-container">
+			<div class="qode-google-map-holder">
+	<div class="qode-google-map" id="qode-map-2335461" data-addresses="[" "]"="" data-custom-map-style="no" data-color-overlay="#393939" data-saturation="-100" data-lightness="-60" data-zoom="12" data-pin="https://stockholm40.qodeinteractive.com/wp-content/uploads/2020/09/pin-4.png" data-unique-id="2335461" data-scroll-wheel="no" data-height="1090"></div>
+			<div class="qode-google-map-overlay"></div>
+	    </div>		</div>
+				</div>
+						</div>
+			</div>
+		</div>
+						</div>
+			</div>
+		</section>
+						</div>
+			</div>
+		</div>
+																						</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="rbt-toolbar" data-theme="Stockholm" data-featured="" data-button-position="50%" data-button-horizontal="right" data-button-alt="no"></div>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-M4XZBMN"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) --><script type="text/javascript">
+/* <![CDATA[ */
+var wpcf7 = {"apiSettings":{"root":"https:\/\/stockholm40.qodeinteractive.com\/wp-json\/contact-form-7\/v1","namespace":"contact-form-7\/v1"}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="js/scripts.js"></script>
+<script type="text/javascript" src="js/rbt-modules.js"></script>
+<script type="text/javascript" src="js/core.min.js"></script>
+<script type="text/javascript" src="js/jquery.easing.1.3.js"></script>
+<script type="text/javascript" src="js/modernizr.js"></script>
+<script type="text/javascript" src="js/fslightbox.min.js"></script>
+<script type="text/javascript" src="js/swiper.min.js"></script>
+<script type="text/javascript">
+/* <![CDATA[ */
+var qodefGlobal = {"vars":{"adminBarHeight":0,"iconArrowLeft":"<svg  xmlns=\"http:\/\/www.w3.org\/2000\/svg\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 34.2 32.3\" xml:space=\"preserve\" style=\"stroke-width: 2;\"><line x1=\"0.5\" y1=\"16\" x2=\"33.5\" y2=\"16\"\/><line x1=\"0.3\" y1=\"16.5\" x2=\"16.2\" y2=\"0.7\"\/><line x1=\"0\" y1=\"15.4\" x2=\"16.2\" y2=\"31.6\"\/><\/svg>","iconArrowRight":"<svg  xmlns=\"http:\/\/www.w3.org\/2000\/svg\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 34.2 32.3\" xml:space=\"preserve\" style=\"stroke-width: 2;\"><line x1=\"0\" y1=\"16\" x2=\"33\" y2=\"16\"\/><line x1=\"17.3\" y1=\"0.7\" x2=\"33.2\" y2=\"16.5\"\/><line x1=\"17.3\" y1=\"31.6\" x2=\"33.5\" y2=\"15.4\"\/><\/svg>","iconClose":"<svg  xmlns=\"http:\/\/www.w3.org\/2000\/svg\" xmlns:xlink=\"http:\/\/www.w3.org\/1999\/xlink\" x=\"0px\" y=\"0px\" viewBox=\"0 0 9.1 9.1\" xml:space=\"preserve\"><g><path d=\"M8.5,0L9,0.6L5.1,4.5L9,8.5L8.5,9L4.5,5.1L0.6,9L0,8.5L4,4.5L0,0.6L0.6,0L4.5,4L8.5,0z\"\/><\/g><\/svg>"}};
+/* ]]> */
+</script>
+<script type="text/javascript" src="js/main.min.js"></script>
+<script type="text/javascript" src="js/widget.min.js"></script>
+<script type="text/javascript" src="js/accordion.min.js"></script>
+<script type="text/javascript" src="js/datepicker.min.js"></script>
+<script type="text/javascript">
+jQuery(document).ready(function(jQuery){jQuery.datepicker.setDefaults({"closeText":"Close","currentText":"Today","monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"nextText":"Next","prevText":"Previous","dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["S","M","T","W","T","F","S"],"dateFormat":"MM d, yy","firstDay":1,"isRTL":false});});
+</script>
+<script type="text/javascript" src="js/effect.min.js"></script>
+<script type="text/javascript" src="js/effect-fade.min.js"></script>
+<script type="text/javascript" src="js/effect-size.min.js"></script>
+<script type="text/javascript" src="js/effect-scale.min.js"></script>
+<script type="text/javascript" src="js/effect-slide.min.js"></script>
+<script type="text/javascript" src="js/position.min.js"></script>
+<script type="text/javascript" src="js/mouse.min.js"></script>
+<script type="text/javascript" src="js/slider.min.js"></script>
+<script type="text/javascript" src="js/tabs.min.js"></script>
+<script type="text/javascript" src="js/jquery.form.min.js"></script>
+<script type="text/javascript">
+var mejsL10n = {"language":"en","strings":{"mejs.download-file":"Download File","mejs.install-flash":"You are using a browser that does not have Flash player enabled or installed. Please turn on your Flash player plugin or download the latest version from https:\/\/get.adobe.com\/flashplayer\/","mejs.fullscreen":"Fullscreen","mejs.play":"Play","mejs.pause":"Pause","mejs.time-slider":"Time Slider","mejs.time-help-text":"Use Left\/Right Arrow keys to advance one second, Up\/Down arrows to advance ten seconds.","mejs.live-broadcast":"Live Broadcast","mejs.volume-help-text":"Use Up\/Down Arrow keys to increase or decrease volume.","mejs.unmute":"Unmute","mejs.mute":"Mute","mejs.volume-slider":"Volume Slider","mejs.video-player":"Video Player","mejs.audio-player":"Audio Player","mejs.captions-subtitles":"Captions\/Subtitles","mejs.captions-chapters":"Chapters","mejs.none":"None","mejs.afrikaans":"Afrikaans","mejs.albanian":"Albanian","mejs.arabic":"Arabic","mejs.belarusian":"Belarusian","mejs.bulgarian":"Bulgarian","mejs.catalan":"Catalan","mejs.chinese":"Chinese","mejs.chinese-simplified":"Chinese (Simplified)","mejs.chinese-traditional":"Chinese (Traditional)","mejs.croatian":"Croatian","mejs.czech":"Czech","mejs.danish":"Danish","mejs.dutch":"Dutch","mejs.english":"English","mejs.estonian":"Estonian","mejs.filipino":"Filipino","mejs.finnish":"Finnish","mejs.french":"French","mejs.galician":"Galician","mejs.german":"German","mejs.greek":"Greek","mejs.haitian-creole":"Haitian Creole","mejs.hebrew":"Hebrew","mejs.hindi":"Hindi","mejs.hungarian":"Hungarian","mejs.icelandic":"Icelandic","mejs.indonesian":"Indonesian","mejs.irish":"Irish","mejs.italian":"Italian","mejs.japanese":"Japanese","mejs.korean":"Korean","mejs.latvian":"Latvian","mejs.lithuanian":"Lithuanian","mejs.macedonian":"Macedonian","mejs.malay":"Malay","mejs.maltese":"Maltese","mejs.norwegian":"Norwegian","mejs.persian":"Persian","mejs.polish":"Polish","mejs.portuguese":"Portuguese","mejs.romanian":"Romanian","mejs.russian":"Russian","mejs.serbian":"Serbian","mejs.slovak":"Slovak","mejs.slovenian":"Slovenian","mejs.spanish":"Spanish","mejs.swahili":"Swahili","mejs.swedish":"Swedish","mejs.tagalog":"Tagalog","mejs.thai":"Thai","mejs.turkish":"Turkish","mejs.ukrainian":"Ukrainian","mejs.vietnamese":"Vietnamese","mejs.welsh":"Welsh","mejs.yiddish":"Yiddish"}};
+</script>
+<script type="text/javascript" src="js/mediaelement-and-player.min.js"></script>
+<script type="text/javascript" src="js/mediaelement-migrate.min.js"></script>
+<script type="text/javascript">
+/* <![CDATA[ */
+var _wpmejsSettings = {"pluginPath":"\/wp-includes\/js\/mediaelement\/","classPrefix":"mejs-","stretching":"responsive"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="js/wp-mediaelement.min.js"></script>
+<script type="text/javascript" src="js/doubletaptogo.js"></script>
+<script type="text/javascript" src="js/jquery.appear.js"></script>
+<script type="text/javascript" src="js/hoverIntent.min.js"></script>
+<script type="text/javascript" src="js/absoluteCounter.min.js"></script>
+<script type="text/javascript" src="js/easypiechart.js"></script>
+<script type="text/javascript" src="js/jquery.mixitup.min.js"></script>
+<script type="text/javascript" src="js/jquery.nicescroll.min.js"></script>
+<script type="text/javascript" src="js/jquery.prettyPhoto.js"></script>
+<script type="text/javascript" src="js/jquery.fitvids.js"></script>
+<script type="text/javascript" src="js/jquery.flexslider-min.js"></script>
+<script type="text/javascript" src="js/infinitescroll.js"></script>
+<script type="text/javascript" src="js/jquery.waitforimages.js"></script>
+<script type="text/javascript" src="js/waypoints.min.js"></script>
+<script type="text/javascript" src="js/jplayer.min.js"></script>
+<script type="text/javascript" src="js/bootstrap.carousel.js"></script>
+<script type="text/javascript" src="js/skrollr.js"></script>
+<script type="text/javascript" src="js/Chart.min.js"></script>
+<script type="text/javascript" src="js/jquery.plugin.min.js"></script>
+<script type="text/javascript" src="js/jquery.countdown.min.js"></script>
+<script type="text/javascript" src="js/jquery.justifiedGallery.min.js"></script>
+<script type="text/javascript" src="js/owl.carousel.min.js"></script>
+<script type="text/javascript" src="js/jquery.carouFredSel-6.2.1.js"></script>
+<script type="text/javascript" src="js/jquery.fullPage.min.js"></script>
+<script type="text/javascript" src="js/lemmon-slider.js"></script>
+<script type="text/javascript" src="js/jquery.mousewheel.min.js"></script>
+<script type="text/javascript" src="js/jquery.touchSwipe.min.js"></script>
+<script type="text/javascript" src="js/isotope.pkgd.min.js"></script>
+<script type="text/javascript" src="js/jquery.parallax-scroll.js"></script>
+<script type="text/javascript" src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDRnACcvVYTmLedJ9xD5WX2jqBnFJONOTw&ver=5.4.18"></script>
+<script type="text/javascript" src="js/default_dynamic.js"></script>
+<script type="text/javascript">
+/* <![CDATA[ */
+var QodeLeftMenuArea = {"width":"260"};
+var QodeAdminAjax = {"ajaxurl":"https:\/\/stockholm40.qodeinteractive.com\/wp-admin\/admin-ajax.php"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="js/default.min.js"></script>
+<script type="text/javascript">
+/* <![CDATA[ */
+var qodeLike = {"ajaxurl":"https:\/\/stockholm40.qodeinteractive.com\/wp-admin\/admin-ajax.php"};
+/* ]]> */
+</script>
+<script type="text/javascript" src="js/qode-like.js"></script>
+<script type="text/javascript" src="js/wp-embed.min.js"></script>
+<script type="text/javascript" src="js/frontend-modules.min.js"></script>
+<script type="text/javascript" src="js/dialog.min.js"></script>
+<script type="text/javascript" src="js/waypoints.min_1.js"></script>
+<script type="text/javascript" src="js/share-link.min.js"></script>
+<script type="text/javascript">
+var elementorFrontendConfig = {"environmentMode":{"edit":false,"wpPreview":false},"i18n":{"shareOnFacebook":"Share on Facebook","shareOnTwitter":"Share on Twitter","pinIt":"Pin it","downloadImage":"Download image"},"is_rtl":false,"breakpoints":{"xs":0,"sm":480,"md":768,"lg":1025,"xl":1440,"xxl":1600},"version":"2.9.9","urls":{"assets":"https:\/\/stockholm40.qodeinteractive.com\/wp-content\/plugins\/elementor\/assets\/"},"settings":{"page":[],"general":{"elementor_global_image_lightbox":"yes","elementor_lightbox_enable_counter":"yes","elementor_lightbox_enable_fullscreen":"yes","elementor_lightbox_enable_zoom":"yes","elementor_lightbox_enable_share":"yes","elementor_lightbox_title_src":"title","elementor_lightbox_description_src":"description"},"editorPreferences":[]},"post":{"id":71,"title":"Contact%20%E2%80%93%20Stockholm","excerpt":"","featuredImage":false}};
+</script>
+<script type="text/javascript" src="js/frontend.min.js"></script>
+<script type="text/javascript" src="js/elementor.js"></script>
+<!-- Language toggle (fixed top-right) — NAV + Contact section (safe mobile RTL) -->
+<style>
+  #langToggle{
+    position:fixed; top:16px; right:16px; z-index:9999;
+    padding:8px 12px; border:1px solid rgba(0,0,0,.12); border-radius:9999px;
+    background:#fff; cursor:pointer; font:600 12px/1.2 Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+    box-shadow:0 2px 8px rgba(0,0,0,.08);
+  }
+  #langToggle{ display:inline-flex; align-items:center; gap:6px; }
+  #langToggle .ms-ico{ font-size:18px; line-height:1; }  
+  #langToggle:focus{ outline:2px solid #000; outline-offset:2px; }
+  /* آیکون ترجمه کنار برچسب دکمه */
+  #langToggle .lng-ico{ font-size:14px; margin-inline-end:6px; vertical-align:-1px; }
+
+  /* فقط سکشن تماس در حالت فارسی راست‌چین شود */
+  html.fa .contactLangScope [data-rtl],
+  html.fa .contactLangScope .rtl-input{
+    direction: rtl;
+    text-align: right;
+  }
+
+  /* پچ ایمن موبایل: فقط راست‌چین متن منو (بدون تغییر چیدمان) */
+  @media (max-width: 768px){
+    html.fa .rtl-mobile-scope,
+    html.fa .rtl-mobile-scope ul,
+    html.fa .rtl-mobile-scope li,
+    html.fa .rtl-mobile-scope a{ text-align: right; }
+
+    /* دکمه زبان: هم‌راستا با هدر، کوچکتر، و همراه اسکرول محو شود */
+    #langToggle{
+      position: absolute;                  /* فقط موبایل: fixed لغو شود */
+      top: var(--lang-top, 12px);          /* با JS محاسبه می‌شود */
+      right: 12px;
+      padding: 6px 10px;
+      font: 600 11px/1.2 Inter,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+      border-radius: 9999px;
+      box-shadow: 0 1px 4px rgba(0,0,0,.08);
+    }
+    /* اگر آیکن کنار متن داری (FA یا Material Symbols) کمی کوچکتر شود */
+    #langToggle .lng-ico,
+    #langToggle .material-symbols-outlined{ font-size:18px; line-height:1; margin-inline-end:6px; vertical-align:-2px; }
+  }
+
+</style>
+
+<button id="langToggle" aria-pressed="false" aria-label="Switch language">
+  <span class="material-symbols-outlined ms-ico" aria-hidden="true">translate</span>
+  <span class="lng-lbl">EN</span>
+</button>
+
+<script>
+(function(){
+  // --- محدوده‌ها ---
+  const form = document.querySelector('#contact-form') || document.querySelector('form');
+  if (!form) return;
+  const sectionScope = form.closest('section, .section, .container, main') || form.parentElement;
+  sectionScope.classList.add('contactLangScope');
+
+  // منوها + نشانه برای پچ موبایل
+  const navScopes = Array.from(document.querySelectorAll(
+    'header nav, nav.header, .site-nav, .navbar, .navigation, #nav, .vertical_menu, .mobile_menu, .menu, .main-menu, .menu-main, .menu-primary'
+  ));
+  navScopes.forEach(n => n.classList.add('rtl-mobile-scope'));
+
+  // --- واژه‌نامه ---
+  const enToFa = {
+    // MENU
+    "Home":"خانه","HOME":"خانه",
+    "About":"درباره","ABOUT":"درباره",
+    "Contact":"تماس","CONTACT":"تماس",
+
+    // Contact section
+    "Contact":"تماس",
+    "Need help with project":"برای پروژه کمک می‌خواهید؟",
+    "Need help with your project":"برای پروژه‌تان کمک می‌خواهید؟",
+    "Get in touch with me":"با من در تماس باشید",
+
+    // Intro paragraph variants
+    "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a":"سال‌هاست روشن است که خواننده هنگام مشاهدهٔ چیدمان صفحه، حواسش با متن قابل‌خواندن پرت می‌شود. دلیل استفاده از لورم ایپسوم این است که",
+    "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.":"سال‌هاست روشن است که خواننده هنگام مشاهدهٔ چیدمان صفحه، حواسش با متن قابل‌خواندن پرت می‌شود.",
+    "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a)":"سال‌هاست روشن است که خواننده هنگام مشاهدهٔ چیدمان صفحه، حواسش با متن قابل‌خواندن پرت می‌شود. دلیل استفاده از لورم ایپسوم این است که",
+
+    // Form labels
+    "Name":"نام",
+    "Email":"ایمیل",
+    "Message":"پیام",
+    "Submit":"ارسال"
+  };
+  const faToEn = Object.fromEntries(Object.entries(enToFa).map(([k,v])=>[v,k]));
+
+  // اهداف راست‌چین در حالت فارسی (فقط سکشن تماس)
+  const TARGETS_EN = [
+    "Contact",
+    "Need help with project","Need help with your project",
+    "Get in touch with me",
+    "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.",
+    "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a",
+    "It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum is that it has a)"
+  ];
+  const TARGETS_FA = [
+    "تماس",
+    "برای پروژه کمک می‌خواهید؟","برای پروژه‌تان کمک می‌خواهید؟",
+    "با من در تماس باشید",
+    "سال‌هاست روشن است که خواننده هنگام مشاهدهٔ چیدمان صفحه، حواسش با متن قابل‌خواندن پرت می‌شود.",
+    "سال‌هاست روشن است که خواننده هنگام مشاهدهٔ چیدمان صفحه، حواسش با متن قابل‌خواندن پرت می‌شود. دلیل استفاده از لورم ایپسوم این است که"
+  ];
+
+  const btn = document.getElementById('langToggle');
+  let toFa = false;
+    /* تراز عمودی دکمه در موبایل: دقیقاً وسط ردیف هدر (لوگو/همبرگری) */
+  function positionLangBtnMobile(){
+    if(!window.matchMedia('(max-width: 768px)').matches){
+      // خارج از موبایل: چیزی ست نکن
+      document.documentElement.style.removeProperty('--lang-top');
+      return;
+    }
+    var header = document.querySelector('.page_header') || document.querySelector('header');
+    if(!header || !btn) return;
+
+    var r  = header.getBoundingClientRect();                 // موقعیت و ارتفاع واقعی هدر
+    var bh = btn.getBoundingClientRect().height || 0;        // ارتفاع دکمه
+    var top = Math.max(8, Math.round(r.top + r.height/2 - bh/2)); // مرکز هدر - نصف ارتفاع دکمه
+    document.documentElement.style.setProperty('--lang-top', top + 'px');
+  }
+
+  // فقط بار اول و هنگام تغییر اندازه/چرخش اجرا شود (روی اسکرول اجرا نشود)
+  window.addEventListener('load', positionLangBtnMobile);
+  window.addEventListener('resize', positionLangBtnMobile);
+  window.addEventListener('orientationchange', positionLangBtnMobile);
+
+
+  // --- توابع عمومی ---
+  function translateNodeText(root, map){
+    if (!root) return;
+    const walker = document.createTreeWalker(
+      root, NodeFilter.SHOW_TEXT,
+      { acceptNode: (node) => {
+          if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+          const p = node.parentNode && node.parentNode.nodeName;
+          if (/(SCRIPT|STYLE|NOSCRIPT|TEXTAREA|INPUT|OPTION)/.test(p)) return NodeFilter.FILTER_REJECT;
+          return NodeFilter.FILTER_ACCEPT;
+        }
+      }
+    );
+    const changes = [];
+    while (walker.nextNode()){
+      const node = walker.currentNode;
+      const raw = node.nodeValue, txt = raw.trim();
+      if (map[txt]) changes.push([node, raw.replace(txt, map[txt])]);
+    }
+    for (const [n,val] of changes){ n.nodeValue = val; }
+  }
+  function translateAttributes(root, map){
+    if (!root) return;
+    root.querySelectorAll('[placeholder]').forEach(el=>{
+      const cur = el.getAttribute('placeholder');
+      if (map[cur]) el.setAttribute('placeholder', map[cur]);
+    });
+    root.querySelectorAll('input[type="submit"][value]').forEach(el=>{
+      const cur = el.getAttribute('value');
+      if (map[cur]) el.setAttribute('value', map[cur]);
+    });
+    root.querySelectorAll('button[type="submit"]').forEach(el=>{
+      const txt = el.textContent.trim();
+      if (map[txt]) el.textContent = map[txt];
+    });
+  }
+  function markRtlTargets(root, list){
+    if (!root) return;
+    const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+    while (walker.nextNode()){
+      const node = walker.currentNode;
+      const txt = (node.nodeValue || '').trim();
+      if (!txt || !node.parentElement) continue;
+      if (list.includes(txt)){ node.parentElement.setAttribute('data-rtl', ''); }
+    }
+  }
+  function flagInputsForRtl(root){
+    if (!root) return;
+    root.querySelectorAll('input[type="text"], input[type="email"], input[type="tel"], input[type="search"], textarea')
+        .forEach(el=>el.classList.add('rtl-input'));
+  }
+  const applyTo = (root,map)=>{ translateNodeText(root,map); translateAttributes(root,map); };
+
+  function applyAll(map){
+    // منوها (فقط ترجمه)
+    navScopes.forEach(ns => translateNodeText(ns, map));
+    // سکشن تماس (ترجمه + راست‌چین)
+    applyTo(sectionScope, map);
+    markRtlTargets(sectionScope, TARGETS_EN);
+    markRtlTargets(sectionScope, TARGETS_FA);
+    flagInputsForRtl(sectionScope);
+  }
+
+  // --- دکمه ---
+  btn.addEventListener('click', function(){
+    toFa = !toFa;
+    const map = toFa ? enToFa : faToEn;
+    applyAll(map);
+    document.documentElement.lang = toFa ? 'fa' : 'en';
+    document.documentElement.classList.toggle('fa', toFa);
+    this.setAttribute('aria-pressed', String(toFa));
+    this.querySelector('.lng-lbl').textContent = toFa ? 'EN' : 'فارسی';
+  });
+
+  // --- مقداردهی اولیه ---
+  if ((document.documentElement.lang || '').toLowerCase().startsWith('fa')){
+    toFa = true; btn.querySelector('.lng-lbl').textContent = 'EN'; document.documentElement.classList.add('fa');
+  } else {
+    toFa = false; btn.querySelector('.lng-lbl').textContent = 'فارسی'; document.documentElement.classList.remove('fa');
+  }
+  if (toFa) { applyAll(enToFa); }
+  // آماده‌سازی اولیه
+  markRtlTargets(sectionScope, TARGETS_EN);
+  flagInputsForRtl(sectionScope);
+})();
+</script>
+<script>
+(function(){
+  const splash = document.getElementById('logoSplash');
+  if(!splash){ document.documentElement.classList.remove('boot'); return; }
+
+  const logo = splash.querySelector('.ls-logo');
+  const reveal = splash.querySelector('.ls-logo .reveal');
+
+  function finish(){
+    splash.classList.add('hide');
+    setTimeout(()=>{ splash.remove(); document.documentElement.classList.remove('boot'); }, 450);
+  }
+  reveal.addEventListener('animationend', finish, { once:true });
+  setTimeout(finish, 3000); // فالس‌بک امن
+
+  /* === فونت لوگو = فونت جمله‌ی هِیرو (Simplicity...) === */
+  function findHero(){
+    const candidates = [
+      'Simplicity is subtracting the obvious and adding the meaningful.',
+      'سادگی یعنی حذف بدیهیات و افزودن معنا.'
+    ];
+    const all = document.querySelectorAll('body *');
+    for(const t of candidates){
+      for(const el of all){
+        const txt = (el.innerText || el.textContent || '').trim();
+        if (txt && txt.indexOf(t) !== -1) return el;
+      }
+    }
+    return null;
+  }
+
+  function applyComputedFont(ref){
+    if(!ref || !logo) return null;
+    const cs = getComputedStyle(ref);
+    logo.style.fontFamily    = cs.fontFamily;
+    logo.style.fontWeight    = cs.fontWeight;
+    logo.style.fontStyle     = cs.fontStyle;
+    logo.style.letterSpacing = cs.letterSpacing;
+    logo.style.fontStretch   = cs.fontStretch || '';
+    logo.style.fontVariantLigatures = cs.fontVariantLigatures || '';
+    return cs;
+  }
+
+  async function waitForFont(cs){
+    if (!('fonts' in document)) return; // پشتیبانی نبود، رد شو
+    try{
+      // رشته‌ی بارگذاری فونت: style weight size family
+      const spec = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+      // حداکثر 1200ms صبر کن؛ اگر زودتر آماده شد، سریع‌تر ادامه بده
+      await Promise.race([ document.fonts.load(spec), new Promise(r=>setTimeout(r,1200)) ]);
+    }catch(e){}
+  }
+
+  (async function boot(){
+    const ref = findHero();
+    const cs  = applyComputedFont(ref) || getComputedStyle(logo);
+
+    // ابتدا یکبار فوری ست کن (تا وزن/فاصله درست شود)
+    applyComputedFont(ref);
+
+    // صبر کن تا فونت واقعاً لود شود (یا تا 1200ms)
+    await waitForFont(cs);
+
+    // یکبار دیگر بعد از لود ست کن (اگر وزن/فونت تغییر کرده باشد)
+    applyComputedFont(ref);
+
+    // حالا نمایش و اجرای انیمیشن
+    splash.classList.add('play');
+  })();
+})();
+</script>
+
+</body></html>
